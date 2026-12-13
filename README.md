@@ -1,5 +1,7 @@
 # FornixDB for Claude
 
+![FornixDB for Claude: memory that lasts, on your own computer](assets/banner.jpg)
+
 Claude forgets everything when a session ends. [**FornixDB**](https://github.com/itdtllc/fornixdb)
 gives it a memory that lasts, kept in a file on your own computer. This plugin teaches Claude how
 to set FornixDB up with you and how to use it well.
