@@ -1,0 +1,12 @@
+{
+  "name": "fornixdb-claude",
+  "owner": { "name": "ITDT LLC", "url": "https://itdtllc.com" },
+  "description": "FornixDB for Claude, by ITDT LLC.",
+  "plugins": [
+    {
+      "name": "fornixdb",
+      "source": "./",
+      "description": "Give Claude a memory that lasts between sessions, kept in a file on your own computer."
+    }
+  ]
+}

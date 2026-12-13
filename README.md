@@ -1,0 +1,73 @@
+# FornixDB for Claude
+
+Claude forgets everything when a session ends. [**FornixDB**](https://github.com/itdtllc/fornixdb)
+gives it a memory that lasts, kept in a file on your own computer. This plugin teaches Claude how
+to set FornixDB up with you and how to use it well.
+
+FornixDB is free and open source (MIT), from ITDT LLC.
+
+## What you can ask
+
+- "Set up FornixDB on this computer."
+- "Remember that we chose the blue design, and why."
+- "What did we decide about the menu last week?"
+- "Where did I leave off on the website?"
+- "Leave a note for my laptop." (needs your own server, see below)
+
+## What's in it
+
+One skill, **fornixdb**, with three short guides. Claude opens only the one it needs.
+
+| Guide | What it covers |
+|---|---|
+| Install | Set up FornixDB, connect it to Claude Code, upgrade it, fix common problems |
+| One computer | Save, find, correct and forget memories. This is all most people need. |
+| Connected | Several computers, and notes between Claude chats and Claude Code sessions |
+
+The plugin is instructions only. It has no scripts, no hooks and no server of its own.
+
+## Start
+
+1. In Claude Code, add the plugin, then start a new session:
+
+   ```
+   /plugin install fornixdb --marketplace itdtllc/fornixdb-claude
+   ```
+
+   If your version doesn't accept that line, run these two:
+
+   ```
+   /plugin marketplace add itdtllc/fornixdb-claude
+   /plugin install fornixdb@fornixdb-claude
+   ```
+
+2. Say "Set up FornixDB on this computer."
+3. Claude shows you the install command from
+   [FornixDB's own page](https://github.com/itdtllc/fornixdb#requirements) and runs it when you
+   agree. It needs Python 3.10 or newer, on macOS, Windows or Linux.
+
+Setup needs Claude Code, because a web or phone chat can't install software on your computer. A
+chat can share the memory afterwards if you run your own FornixDB server.
+
+## What setup changes
+
+Claude asks before each of these:
+
+- **Installs FornixDB**, in a folder of its own, with a small language model (about 30 MB, from
+  Hugging Face) the first time it's used.
+- **Connects it to Claude Code**, so Claude can save and find memories.
+- **Adds two hooks, if you want them.** One saves a short summary when a session ends. The other
+  delivers reminders, and syncs if you use a server.
+
+## Your data
+
+Your memories stay in a file on your computer. They go to another computer only if you set up your
+own server. ITDT LLC receives nothing. What Claude reads from the memory becomes part of your
+conversation, like anything else you show it. See [PRIVACY.md](PRIVACY.md).
+
+## More
+
+- [FornixDB](https://github.com/itdtllc/fornixdb): the program, and its full documentation
+- [Running your own server](https://github.com/itdtllc/fornixdb/blob/main/HOSTING.md)
+- [What's new in this plugin](CHANGELOG.md)
+- Questions: https://itdtllc.com/contact.html

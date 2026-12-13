@@ -1,0 +1,16 @@
+{
+  "name": "fornixdb",
+  "displayName": "FornixDB",
+  "version": "1.0.0",
+  "description": "Give Claude a memory that lasts between sessions, kept in a file on your own computer. Helps you set up FornixDB, save and find memories, and pass notes between your Claude chats and your computers.",
+  "author": { "name": "ITDT LLC", "url": "https://itdtllc.com" },
+  "homepage": "https://github.com/itdtllc/fornixdb-claude",
+  "documentationUrl": "https://github.com/itdtllc/fornixdb-claude#readme",
+  "supportUrl": "https://itdtllc.com/contact.html",
+  "privacyPolicyUrl": "https://github.com/itdtllc/fornixdb-claude/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/itdtllc/fornixdb-claude/blob/main/LICENSE",
+  "repository": "https://github.com/itdtllc/fornixdb-claude",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["memory", "persistent-memory", "local-first", "privacy", "notes", "mcp"]
+}
