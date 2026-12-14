@@ -14,6 +14,8 @@ FornixDB is free and open source (MIT), from ITDT LLC.
 - "Remember that we chose the blue design, and why."
 - "What did we decide about the menu last week?"
 - "Where did I leave off on the website?"
+- "What's still open on the website, and what did the other session finish?"
+- "Upgrade FornixDB."
 - "Leave a note for my laptop." (needs your own server, see below)
 
 ## What's in it
@@ -23,7 +25,7 @@ One skill, **fornixdb**, with three short guides. Claude opens only the one it n
 | Guide | What it covers |
 |---|---|
 | Install | Set up FornixDB, connect it to Claude Code, upgrade it, fix common problems |
-| One computer | Save, find, correct and forget memories. This is all most people need. |
+| One computer | Save, find, correct and forget memories, and share a task list between sessions. This is all most people need. |
 | Connected | Several computers, and notes between Claude chats and Claude Code sessions |
 
 The plugin is instructions only. It has no scripts, no hooks and no server of its own.

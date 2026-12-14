@@ -1,7 +1,8 @@
 # Several computers, and notes between Claude chats and sessions
 
 This needs a FornixDB server that the person runs themselves, on their own computer. There is no
-FornixDB cloud. It needs FornixDB 1.15.0 or newer everywhere.
+FornixDB cloud. It needs FornixDB 1.15.0 or newer everywhere,
+and 1.18.0 or newer for shared tasks.
 
 ```
  laptop  --sends its memories-->   the person's   <--reads and writes--   web or phone chat
@@ -12,6 +13,7 @@ FornixDB cloud. It needs FornixDB 1.15.0 or newer everywhere.
   computers' memories are not copied to it.
 - A web or phone chat has no memory file, so it uses the server's directly.
 - The chat can leave a note for one computer. Only that computer receives it.
+- There is one list of shared tasks, on the server. Every computer and chat sees the same one.
 
 ## Set it up
 
@@ -49,7 +51,13 @@ with the topic `for-laptop`.
 4. **To change a note,** use `remember` with the same title and the same topics.
 5. Tell the person when it's urgent. The note arrives at the computer's next sync, and a session
    still has to look for it.
-6. **Before asking the person what a session is doing,** look for its status note: `show_memory`
+6. **Before you say something is open or done,** call `list_tasks`. When you finish a step, mark it
+   with `update_task`.
+7. **If the reply says a note is held because you weren't introduced,** the owner has limited who
+   may leave notes. They decide whether to introduce you; section 5 of HOSTING.md says how. That
+   one-time code is the only one a person gives you in the chat. Don't save it or the pass you get
+   for it as a memory.
+8. **Before asking the person what a session is doing,** look for its status note: `show_memory`
    with `status-` and the session's name, or `recall_memory` with "STATUS" and the time "today".
    Check the date, since an old one may no longer be true.
 
@@ -66,7 +74,9 @@ with the topic `for-laptop`.
    fornixdb recall --hosted "what did we decide about the menu"
    ```
 
-4. **Keep a status note if the person wants one.** Save it when your task changes, or when you
+4. **Share the state of the work** with a shared task (see
+   [one-computer.md](one-computer.md)). A step you mark done shows as done everywhere.
+5. **Keep a status note if the person wants one.** Save it when your task changes, or when you
    start or stop waiting for them. The same name replaces the last one:
 
    ```bash

@@ -11,6 +11,8 @@ Use the FornixDB tools when they're connected. Otherwise the commands do the sam
 | Save or update | `remember` | `fornixdb store --name invoice-template --topic billing --gist "..."` |
 | Set a reminder | `remind_me` | `fornixdb remind "call the bank" --when "friday at 3pm"` |
 | Retire one | `forget_memory` | |
+| See what is open or done | `list_tasks` | `fornixdb task list` |
+| Mark a step done | `update_task` | `fornixdb task done website 2` |
 
 ## Find
 
@@ -57,6 +59,22 @@ This shows how a memory changed over time. If a search keeps returning the wrong
 `forget_memory` takes a memory out of searches, and it can be recovered. If the person wants
 something erased for good, tell them forgetting doesn't do that, and point them to "Disk budget"
 in FornixDB's README.
+
+## Shared tasks
+
+A task is one list of steps that every session reads and updates, so one session doesn't call
+something open after another finished it. It needs FornixDB 1.18.0 or newer.
+
+```bash
+fornixdb task add website "fix the menu" "check it on a phone" --title "Website fixes"
+fornixdb task done website 1 --note "tested in the browser"
+fornixdb task list
+```
+
+- **Check `list_tasks` before you say something is open or done.**
+- **Mark a step as soon as it's finished,** and say in the note how you know.
+- Make a task for work that several sessions share or that lasts longer than one. Small jobs don't
+  need one.
 
 ## Look after it
 

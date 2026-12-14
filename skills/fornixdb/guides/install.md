@@ -83,13 +83,27 @@ start a new session and ask "what do you remember about the setup?".
 
 ## Upgrade
 
-Follow https://github.com/itdtllc/fornixdb#upgrading. The parts people miss:
+Ask first, then run these with the Python FornixDB is installed in (step 2):
 
-1. Copy the store first: `fornix.db`, plus `fornix.db-wal` and `fornix.db-shm` if they exist.
-2. **On Windows, close every Claude session before upgrading.** A running `fornixdb-mcp.exe`
-   makes the upgrade fail and can break the old version too. You can't do this from a session
-   that uses FornixDB, so give the person the command to run in PowerShell after closing Claude.
-3. Afterwards, restart Claude and run `fornixdb doctor`.
+```bash
+fornixdb --version
+fornixdb upgrade --check
+fornixdb upgrade
+```
+
+**From 1.19.0 on, that is all.** Claude sessions can stay open, on Windows too. The command backs
+up the memories, installs the newest release, checks that it can open them, and puts the old
+version back if anything fails. On Windows, run it as `python -m fornixdb upgrade`.
+
+**Version 1.18.0 or older** doesn't have `fornixdb upgrade`. Follow the steps for it at
+https://github.com/itdtllc/fornixdb#upgrading, one last time. On Windows a running
+`fornixdb-mcp.exe` makes pip fail and can break the old version, so don't skip the step about it.
+
+**Installed from a clone** (`pip install -e .`)? The same page says which version to check out
+first.
+
+Afterwards, open sessions keep the old version until they are restarted. Tell the person, and run
+`fornixdb doctor`.
 
 ## Fix
 
@@ -99,6 +113,7 @@ Follow https://github.com/itdtllc/fornixdb#upgrading. The parts people miss:
 | "no FornixDB store at ..." | Run `fornixdb init`, or name the right file with `--db PATH`. |
 | No FornixDB tools in Claude | Check `claude mcp list`, then start a new session. |
 | Memories seem to be missing | Two stores may be in use. Compare the paths in `claude mcp list` and in the hooks. |
+| An upgrade failed | Read its message: it says whether the old version is back. The backups are in `~/.fornixdb/upgrade-backups`. |
 | Anything else | `fornixdb doctor`, then `fornixdb errors`. |
 
 ## Turn it off

@@ -1,6 +1,6 @@
 ---
 name: fornixdb
-description: Set up and use FornixDB, a private memory for AI that lives in a file on the person's own computer and lasts between sessions. Use when someone asks to install, connect, upgrade or fix FornixDB, wants Claude to remember things from one session to the next, asks to save, find, correct or forget something in FornixDB, asks what was decided or done earlier and FornixDB is connected, or wants Claude chats and Claude Code sessions on different computers to leave each other notes.
+description: Set up and use FornixDB, a private memory for AI that lives in a file on the person's own computer and lasts between sessions. Use when someone asks to install, connect, upgrade or fix FornixDB, wants Claude to remember things from one session to the next, asks to save, find, correct or forget something in FornixDB, asks what was decided or done earlier, or which tasks are open, and FornixDB is connected, or wants Claude chats and Claude Code sessions on different computers to leave each other notes.
 ---
 
 # FornixDB
@@ -14,7 +14,7 @@ Open only the guide you need:
 | The person wants to | Read |
 |---|---|
 | Install it, connect it to Claude Code, upgrade it, or fix it | [guides/install.md](guides/install.md) |
-| Save, find, correct or forget things on one computer | [guides/one-computer.md](guides/one-computer.md) |
+| Save, find, correct or forget things on one computer, or share a task list between sessions | [guides/one-computer.md](guides/one-computer.md) |
 | Use several computers or a web chat, or pass notes between them | [guides/connected.md](guides/connected.md) |
 
 Most people need one computer and nothing else. Don't bring up a server unless they ask for
