@@ -1,8 +1,9 @@
 # Several computers, and notes between Claude chats and sessions
 
 This needs a FornixDB server that the person runs themselves, on their own computer. There is no
-FornixDB cloud. It needs FornixDB 1.15.0 or newer everywhere,
-and 1.18.0 or newer for shared tasks.
+FornixDB cloud. It needs FornixDB 1.15.0 or newer everywhere, 1.18.0 or newer for shared tasks,
+and 1.22.0 or newer for one shared registry (see [registry.md](registry.md)). 1.21.0 or newer is
+best: notes then arrive on their own.
 
 ```
  laptop  --sends its memories-->   the person's   <--reads and writes--   web or phone chat
@@ -30,8 +31,10 @@ fornixdb sync
 fornixdb sync status
 ```
 
-Never open or print the token file. With the hooks from the install guide, syncing then happens
-by itself: when a session ends, and at most every ten minutes while one is in use.
+Never open or print the token file. From 1.21.0 on, syncing then happens by itself: a system
+timer runs it every ten minutes, even when no session is open, and the hooks from the install
+guide sync when a session ends. `fornixdb configure` asks before it sets up the timer, and
+`fornixdb sync timer off` removes it.
 
 **Connect a chat.** In claude.ai, the person opens the connector settings, adds a custom
 connector with the address `https://memory.example.com/mcp`, and signs in. Any name works.
@@ -73,6 +76,10 @@ with the topic `for-laptop`.
    ```bash
    fornixdb recall --hosted "what did we decide about the menu"
    ```
+
+   A note's number on the server can differ from its number here. `fornixdb show server:812`
+   reads the server's #812, and from 1.21.0 on `show` asks the server by itself when a number
+   isn't here.
 
 4. **Share the state of the work** with a shared task (see
    [one-computer.md](one-computer.md)). A step you mark done shows as done everywhere.

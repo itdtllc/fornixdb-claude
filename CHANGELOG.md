@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.0 - December 19, 2026
+
+Updated for FornixDB 1.22.0.
+
+- A new guide for the registry, FornixDB's map of who can do what: looking members up, adding
+  them, recording how a request went, and why admitting a member is always the person's step.
+- Notes arrive on their own from FornixDB 1.21.0, through a background timer that setup asks
+  about.
+- A note's number on the server can differ from its number on a computer, and how to read
+  either one.
+
 ## 1.1.0 - December 13, 2026
 
 Updated for FornixDB 1.19.0.

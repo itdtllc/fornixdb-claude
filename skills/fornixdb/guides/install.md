@@ -53,7 +53,8 @@ agrees. Keep every hook that is already there.
 
 - **Remember each session.** When a session ends, FornixDB saves a short summary of it.
 - **Keep in step.** When a message is sent, FornixDB delivers reminders that are due and, if
-  the person uses a server, syncs in the background.
+  the person uses a server, syncs in the background. From 1.21.0 a computer that syncs also gets
+  a system timer that syncs every ten minutes; `fornixdb configure` asks about it first.
 
 ```json
 {

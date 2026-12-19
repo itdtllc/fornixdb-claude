@@ -17,16 +17,18 @@ FornixDB is free and open source (MIT), from ITDT LLC.
 - "What's still open on the website, and what did the other session finish?"
 - "Upgrade FornixDB."
 - "Leave a note for my laptop." (needs your own server, see below)
+- "Which of my sessions can transcribe audio, and is it running?"
 
 ## What's in it
 
-One skill, **fornixdb**, with three short guides. Claude opens only the one it needs.
+One skill, **fornixdb**, with four short guides. Claude opens only the one it needs.
 
 | Guide | What it covers |
 |---|---|
 | Install | Set up FornixDB, connect it to Claude Code, upgrade it, fix common problems |
 | One computer | Save, find, correct and forget memories, and share a task list between sessions. This is all most people need. |
 | Connected | Several computers, and notes between Claude chats and Claude Code sessions |
+| Registry | A map of the AI sessions, models, programs and people your AIs can turn to: what each is for, its limits, whether it's up and how to start it |
 
 The plugin is instructions only. It has no scripts, no hooks and no server of its own.
 
