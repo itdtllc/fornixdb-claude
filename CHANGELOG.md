@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.1 - December 19, 2026
+
+Updated for FornixDB 1.23.1.
+
+- The registry guide covers turning a waiting change down with `registry decline`, which is the
+  person's step, like admitting.
+- What a NAME-proposed member is: a chat's proposal that met a name the person had already
+  admitted.
+
 ## 1.2.0 - December 19, 2026
 
 Updated for FornixDB 1.22.0.

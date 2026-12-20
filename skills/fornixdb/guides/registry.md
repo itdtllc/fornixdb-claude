@@ -49,6 +49,10 @@ fornixdb registry admit --all
 member on one screen. It never applies a change that is waiting on a member: they admit that
 member by name to see the change and apply it.
 
+To turn a waiting change down instead, the person runs `fornixdb registry decline transcriber`
+(FornixDB 1.23.0 or newer). It shows the whole change, asks once, and drops it; the member stays
+as it was. Declining is the person's too: give them the command, never run it for them.
+
 ## Use a member
 
 1. **Look it up**, and read its limits.
@@ -85,6 +89,9 @@ of prompt. The person turns them on with `fornixdb tools enable find_provider` a
 `fornixdb tools enable update_provider` on the computer whose memory the chat uses, which is the
 server for a chat. Ask before you suggest it.
 
-A chat can't admit anything. A change it makes to an admitted member waits for the person. If
+A chat can't admit or decline anything. A change it makes to an admitted member waits for the
+person. If a chat proposed a member under a name the person had already admitted on one of their
+computers, the server keeps the chat's proposal as NAME-proposed and lists a conflict for the
+person (FornixDB 1.23.1 or newer). If
 the server only accepts notes from chats it was introduced to, the chat sends its `pass` with
 `update_provider`, as it does with notes.
