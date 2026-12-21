@@ -20,7 +20,14 @@ Use the FornixDB tools when they're connected. Otherwise the commands do the sam
   where something was left.
 - **Questions about when go to the timeline.** "What did we do last week?" needs
   `recall_timeline` with the person's own words. `recall_memory` can't answer it.
+- **Notes that are rewritten often:** `fornixdb timeline "last two weeks" --current` lists
+  each one once, at its newest, instead of every earlier version (FornixDB 1.25.0 or newer).
 - Results are one-line summaries. Read one in full only when you need the detail.
+- **"not sent: the answer is ... characters"** means the answer was too large to hand to you
+  whole (over 50,000 characters, from FornixDB 1.25.0). It isn't an error. Narrow the request
+  the way the message says. Only if you really need all of it, run it again with
+  `--large "why"` (with the tools, `show_memory`'s `large`), giving your actual reason. The
+  person can see every such reason with `fornixdb errors --large-answers`.
 - Keep one distinctive word from the subject in the search, such as a name or a project.
 - **Nothing found is not the answer.** Say nothing was stored, then carry on with your other
   tools or what you know.

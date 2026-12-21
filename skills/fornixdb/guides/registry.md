@@ -23,6 +23,11 @@ fornixdb registry show transcriber
   `--effect answers` for only those that change nothing, or `--data computer` for only those
   whose data stays on this computer.
 - "Nothing listed" is an answer. Don't guess a member that wasn't returned.
+- `show` takes several names at once: `fornixdb registry show transcriber backup-box`.
+- **A search that starts with a `registry:` line** (FornixDB 1.24.0 or newer) asked about a
+  member. Memories keep old names and old states; the registry has the current one, so read it
+  with the command the line gives before you answer. If the line says a word may be an old name,
+  check the map rather than trusting the memory.
 
 ## Add or change
 

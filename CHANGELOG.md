@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.2 - December 21, 2026
+
+Updated for FornixDB 1.25.0.
+
+- What to do when FornixDB holds back an answer as too large: narrow the request, and use
+  `--large "why"` only with a real reason.
+- `timeline --current` for notes that are rewritten often.
+- A search that starts with a `registry:` line points to the registry's current state; read it
+  before answering. `registry show` takes several names.
+
 ## 1.2.1 - December 19, 2026
 
 Updated for FornixDB 1.23.1.
