@@ -59,7 +59,8 @@ with the topic `for-laptop`.
 7. **If the reply says a note is held because you weren't introduced,** the owner has limited who
    may leave notes. They decide whether to introduce you; section 5 of HOSTING.md says how. That
    one-time code is the only one a person gives you in the chat. Don't save it or the pass you get
-   for it as a memory.
+   for it as a memory. With that limit on, a chat without a pass also can't set reminders,
+   correct or forget memories, or change tasks and the registry (FornixDB 1.30.0).
 8. **Before asking the person what a session is doing,** look for its status note: `show_memory`
    with `status-` and the session's name, or `recall_memory` with "STATUS" and the time "today".
    Check the date, since an old one may no longer be true.

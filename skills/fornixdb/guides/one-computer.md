@@ -18,8 +18,13 @@ Use the FornixDB tools when they're connected. Otherwise the commands do the sam
 
 - **Look before you answer** anything that depends on earlier work: a decision, a preference,
   where something was left.
+- From FornixDB 1.32.0 the timeline also takes a stretch of time: "between dec 28 and jan 3",
+  "june to july", "last weekend". A date like 1/2/2026 is refused, because it could be two days.
 - **Questions about when go to the timeline.** "What did we do last week?" needs
   `recall_timeline` with the person's own words. `recall_memory` can't answer it.
+- **You know which project it is about:** name it, `fornixdb recall "invoice template" --project website`.
+  Similar notes of other projects then stay out of the way. If nothing comes back, search again
+  without it: the name may be spelled another way (`fornixdb projects` lists them).
 - **Notes that are rewritten often:** `fornixdb timeline "last two weeks" --current` lists
   each one once, at its newest, instead of every earlier version (FornixDB 1.25.0 or newer).
 - Results are one-line summaries. Read one in full only when you need the detail.
@@ -61,9 +66,34 @@ fornixdb lineage invoice-template
 This shows how a memory changed over time. If a search keeps returning the wrong memory, use
 `mark_irrelevant` with the search words. It only affects searches like that one.
 
+**Only a part changed?** When a new memory corrects one point of an older one and the rest still
+holds, keep both and link them, new one first:
+
+```bash
+fornixdb link 855 812 --relation refines
+```
+
+From 1.32.0 FornixDB tells you when a new memory says "corrects #812" while #812 still counts as
+current, and shows both commands: the one that replaces it and this one.
+
+## Set a reminder
+
+Say the time plainly: "in 90 minutes", "tomorrow at 9am", "friday at 3pm", "jan 15", or an exact
+time such as "2027-01-15 09:00". From FornixDB 1.31.0 "today at 5pm", "5pm tomorrow" and "monday
+morning" work too.
+
+- **A weekday never means today.** On a Friday, "friday at 3pm" is a week away. If the person
+  means today, say "today at 3pm" (before 1.31.0, give the exact time).
+- **Give am or pm.** "Tomorrow at 9" is refused. When a way of saying the time is refused, nothing
+  is stored: work out the time and give it exactly. Older versions refuse more, such as "in 1.5
+  hours".
+- Tell the person the date and time that came back, so a wrong one is noticed now.
+
 ## Forget
 
-`forget_memory` takes a memory out of searches, and it can be recovered. If the person wants
+`forget_memory` takes a memory out of searches, and it can be recovered: `fornixdb restore 812`
+brings back one that was forgotten or replaced by mistake (FornixDB 1.28.0 or newer). A link made
+by mistake is taken back with `fornixdb unlink 812 640` (1.29.0 or newer); both memories stay. If the person wants
 something erased for good, tell them forgetting doesn't do that, and point them to "Disk budget"
 in FornixDB's README.
 
@@ -89,5 +119,9 @@ fornixdb task list
   what to merge or shorten; the person agrees before you change anything.
 - **Back up.** `fornixdb backup --to ~/fornixdb-backups` makes a safe copy, even while the memory
   is in use. A backup holds everything remembered, so keep it somewhere private.
+- **Put a backup back** (FornixDB 1.32.0 or newer). `fornixdb backup --put-back FILE` makes that
+  backup the memory again. Anything saved after the backup is then missing from it, so tell the
+  person its date and ask first. The files that were there are moved aside, not deleted; have
+  the person close their AI apps before. Never copy a backup over the memory by hand.
 - **Import notes.** `fornixdb import-markdown notes.md` turns a Markdown file into memories, one
   per section.

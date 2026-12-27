@@ -18,10 +18,12 @@ FornixDB is free and open source (MIT), from ITDT LLC.
 - "Upgrade FornixDB."
 - "Leave a note for my laptop." (needs your own server, see below)
 - "Which of my sessions can transcribe audio, and is it running?"
+- "Set up a coordinator for my sessions." Then, in the coordinator: "What needs me?"
 
 ## What's in it
 
-One skill, **fornixdb**, with four short guides. Claude opens only the one it needs.
+One skill, **fornixdb**, with six short guides, and one agent description. Claude opens only the
+guide it needs.
 
 | Guide | What it covers |
 |---|---|
@@ -29,8 +31,15 @@ One skill, **fornixdb**, with four short guides. Claude opens only the one it ne
 | One computer | Save, find, correct and forget memories, and share a task list between sessions. This is all most people need. |
 | Connected | Several computers, and notes between Claude chats and Claude Code sessions |
 | Registry | A map of the AI sessions, models, programs and people your AIs can turn to: what each is for, its limits, whether it's up and how to start it |
+| Coordinator setup | Set up, check, repair or remove a coordinator. For people who run three or more sessions |
+| Coordinator | What the coordinator session does: suggests which session should do a job, and keeps one list of the questions that wait for you |
 
 The plugin is instructions only. It has no scripts, no hooks and no server of its own.
+
+**The coordinator** is one more Claude Code session that you start yourself. It reads the short
+status notes your other sessions save, merges repeated questions, and shows you one list with the
+exact words to type and where. It approves nothing: a yes to an action counts only where you
+type it. You need it only if keeping track of several sessions has become work.
 
 ## Start
 
@@ -64,6 +73,12 @@ Claude asks before each of these:
 - **Connects it to Claude Code**, so Claude can save and find memories.
 - **Adds two hooks, if you want them.** One saves a short summary when a session ends. The other
   delivers reminders, and syncs if you use a server.
+
+Setting up the coordinator, only if you ask for it, adds three more things, each on your yes: a
+folder for its lists, entries for your sessions in the registry (you admit them yourself), and a
+small rules file in your Claude Code folder that asks each session to keep a status note. Your
+`CLAUDE.md` and your permission settings are not touched. "Remove
+the coordinator" takes them out again.
 
 ## Your data
 

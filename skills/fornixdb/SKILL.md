@@ -1,6 +1,6 @@
 ---
 name: fornixdb
-description: Set up and use FornixDB, a private memory for AI that lives in a file on the person's own computer and lasts between sessions. Use when someone asks to install, connect, upgrade or fix FornixDB, wants Claude to remember things from one session to the next, asks to save, find, correct or forget something in FornixDB, asks what was decided or done earlier, or which tasks are open, and FornixDB is connected, asks which AI session, model, program or tool can do something, what is running or how to start it, or wants Claude chats and Claude Code sessions on different computers to leave each other notes.
+description: Set up and use FornixDB, a private memory for AI that lives in a file on the person's own computer and lasts between sessions. Use when someone asks to install, connect, upgrade or fix FornixDB, wants Claude to remember things from one session to the next, asks to save, find, correct or forget something in FornixDB, asks what was decided or done earlier, or which tasks are open, and FornixDB is connected, asks which AI session, model, program or tool can do something, what is running or how to start it, runs several AI sessions and wants one list of what waits for them, or wants Claude chats and Claude Code sessions on different computers to leave each other notes.
 ---
 
 # FornixDB
@@ -17,9 +17,13 @@ Open only the guide you need:
 | Save, find, correct or forget things on one computer, or share a task list between sessions | [guides/one-computer.md](guides/one-computer.md) |
 | Use several computers or a web chat, or pass notes between them | [guides/connected.md](guides/connected.md) |
 | Find which session, model, program or person can do something, see what's running, or start it | [guides/registry.md](guides/registry.md) |
+| Set up, check, repair or remove a coordinator for several AI sessions | [guides/coordinator-setup.md](guides/coordinator-setup.md) |
+| Act as the coordinator: suggest which session does a job, keep the list of what needs the person | [guides/coordinator.md](guides/coordinator.md) |
 
 Most people need one computer and nothing else. Don't bring up a server unless they ask for
 several computers, or for a web or phone chat that shares the memory.
+Don't bring up the coordinator unless they run several sessions and say that keeping track of
+them is a burden.
 
 ## Find out where you are
 

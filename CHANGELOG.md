@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.3.0 - December 27, 2026
+
+Checked with FornixDB 1.32.0; the coordinator needs 1.28.0 or newer.
+
+- New: a coordinator for people who run several AI sessions. One more session suggests which of
+  your sessions should do a piece of work, and keeps one list of the questions that wait for you,
+  with repeats merged and the exact words to type. It approves nothing.
+- A guide to set it up, check it, repair it and remove it. Every change is shown first and made
+  only on your yes, and an install record says how to undo each one.
+- An agent description, `coordinator`, to start that session with.
+- Brought up to FornixDB 1.30.0: goals for work that uses several registry members, asking for a
+  member to be running, `restore` and `unlink`, and what a chat without a pass can't do when the
+  owner has limited senders.
+- How to say a reminder's time, and that a weekday's name never means today.
+- When to name the project in a search.
+- For FornixDB 1.32.0: asking about a stretch of time, putting a backup back, and linking a
+  memory that corrects only a part of another.
+
 ## 1.2.2 - December 21, 2026
 
 Updated for FornixDB 1.25.0.
